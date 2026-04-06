@@ -4,7 +4,7 @@ width = getWidth();
 height = getHeight();
 
 GFP = newArray(width * height * nI);
-mtPhagy = newArray(width * height * nI);
+MMP = newArray(width * height * nI);
 
 
 for (i = 0; i < nI; i++) {
@@ -27,10 +27,10 @@ for (i = 0; i < nI; i++) {
 	    for (x = 0; x < width; x++) {
 	        pixelValue = getPixel(x, y);
 		    index = i * (width * height) + y * width + x;
-		    mtPhagy[index] = pixelValue;
+		    MMP[index] = pixelValue;
 	    }
 	}
 }
 
-Array.show("title", GFP, mtPhagy);
+Array.show("title", GFP, MMP);
 
